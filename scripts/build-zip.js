@@ -24,6 +24,7 @@ mkdirSync(dist, { recursive: true })
 const copyPaths = [
   'auth',
   'modules/jobs',
+  'modules/aiEvaluation',
   'modules/report',
   'modules/property',
   'modules/title',
@@ -80,10 +81,12 @@ const workerPkg = {
     mongoose: pick('mongoose'),
     multer: pick('multer'),
     'pdf-merger-js': pick('pdf-merger-js'),
+    'pdf-parse': pick('pdf-parse'),
     'promise-limit': pick('promise-limit'),
     resend: pick('resend'),
     'to-words': pick('to-words'),
     xlsx: pick('xlsx'),
+    '@anthropic-ai/sdk': pick('@anthropic-ai/sdk'),
   },
 }
 
